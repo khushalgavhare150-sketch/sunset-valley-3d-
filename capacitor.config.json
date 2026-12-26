@@ -1,0 +1,8 @@
+{
+  "appId": "com.gavhareyash.sunsetvalley3d",
+  "appName": "Sunset Valley 3D",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
